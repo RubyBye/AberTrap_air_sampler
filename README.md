@@ -31,7 +31,7 @@ This repository contains all the necessary files, instructions, and documentatio
 ## Getting Started
 1. Read the [Publication](https://www.biorxiv.org/content/10.64898/2026.09.02.746715v1)
 2. Gather the required materials and equipment as specified in [Components](./Components/).
-3. Follow the [Assembly Instructions](./Assembly/AberTrap_Assembly_instructions.md) to build the device.
+3. Follow the [Assembly Instructions](AberTrap_air_sampler/Assembly/AberTrap_Assembly_instructions.md) to build the device.
 4. Follow the [Programming Instructions](./Programming/Trinket_programming_instructions.md) to set it spinning.
 5. Perform a [Test Run](./Validation_and_testing) to check that it is working as expected.
 6. Deploy!
